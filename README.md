@@ -256,8 +256,6 @@ New firmware is published on the [Releases page](https://github.com/sensy-one/S1
 <details>
 <summary>Optional: Recover or update over USB</summary>
 
-> [!WARNING]
-> A factory install can erase the saved settings and the Zigbee network.
 
 Use this to install the first OTA-capable firmware on a sensor that runs v1.1.1 or older, or to recover a sensor that no longer starts. Firmware up to v1.1.1 has no Zigbee update support, so that one update has to go over USB. The installed version shows on the Home Assistant device page under **Firmware**, or in Zigbee2MQTT on the device's **About** tab under **Firmware version**.
 
